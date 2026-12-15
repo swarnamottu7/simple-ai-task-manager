@@ -1,0 +1,5 @@
+# Streamlit 1.39.0 is compatible with Python 3.8.
+streamlit==1.39.0
+
+# Backport of zoneinfo for Python 3.8.
+backports.zoneinfo==0.2.1; python_version < "3.9"
